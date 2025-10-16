@@ -1,0 +1,9 @@
+com\familygrocery\scenes\GroceryListScene.class
+com\familygrocery\App.class
+com\familygrocery\models\GroceryItem.class
+com\familygrocery\scenes\AIAssistantScene$RecipeBook.class
+com\familygrocery\scenes\FamilyScene.class
+com\familygrocery\DatabaseHelper.class
+com\familygrocery\scenes\LoginScene.class
+com\familygrocery\models\FamilyMember.class
+com\familygrocery\scenes\AIAssistantScene.class
